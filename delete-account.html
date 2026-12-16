@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Delete Your Account and Data - Pixel Pickers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+
+<h1>Delete Your Account and Data</h1>
+<p class="muted">App: <b>Pixel Pickers</b> &middot; Developer: <b class="dev">the developer</b></p>
+
+<p>This page explains how to ask us to delete your Pixel Pickers account and the personal data linked to it, or to delete only some of your data without closing your account.</p>
+
+<h2>How to request account deletion</h2>
+<ol>
+<li>Send an email to <a class="mail" href="#">our support email</a> <b>from the email address you use to sign in with Google</b>.</li>
+<li>Use the subject line: <b>Delete my Pixel Pickers account</b>.</li>
+<li>In the message, write your <b>player name</b> as shown on the leaderboard. You do not need to send any password or other sensitive information.</li>
+<li>We will confirm your request by replying to the same email address and complete the deletion within <b>30 days</b>. We will tell you when it is done.</li>
+</ol>
+
+<h2>What is deleted</h2>
+<ul>
+<li>Your Google account ID and email address stored with your Pixel Pickers account.</li>
+<li>Your player name, player ID and leaderboard entry (you will no longer appear on the leaderboard).</li>
+<li>Your game progress stored on our servers: highest level, stars, score, coins and boosters.</li>
+<li>Your wallet profile, any unpaid reward balance (it is cancelled and cannot be recovered) and any pending withdrawal requests.</li>
+<li>Payout details you entered that are not needed for records: the Easypaisa or JazzCash number, Binance ID or USDT wallet address saved in your profile.</li>
+</ul>
+
+<h2>What may be kept, and for how long</h2>
+<ul>
+<li><b>Payment and payout records</b> (amounts, dates, payout method and transaction ID of payments we already made): kept for up to <b>5 years</b>, or longer if the law requires, for accounting, tax and dispute purposes.</li>
+<li><b>Fraud-prevention records</b> (for example, logs of rejected or suspicious reward claims and the account ID linked to them): kept for up to <b>12 months</b> to stop abuse and repeat fraud.</li>
+<li>Records we must keep to follow the law or protect legal claims are kept only for as long as required.</li>
+</ul>
+<p>After these periods, the remaining records are deleted or anonymised.</p>
+
+<h2>Delete only some of your data (without deleting your account)</h2>
+<p>You can also email us (same address and verification as above) to request deletion of only part of your data, for example:</p>
+<ul>
+<li>Remove your payout details (phone number, Binance ID or wallet address).</li>
+<li>Remove your name from the public leaderboard, or change your player name.</li>
+<li>Reset your game progress stored on our servers.</li>
+</ul>
+<p>Use the subject line <b>Delete some Pixel Pickers data</b> and tell us which data you want deleted. We will complete the request within 30 days.</p>
+
+<h2>Data stored on your device and ad data</h2>
+<ul>
+<li>Data stored only on your device is removed when you uninstall the app or clear its storage.</li>
+<li>Ad-related identifiers are handled by Google. You can reset your advertising ID or opt out of personalised ads in your Android settings (Settings &gt; Google &gt; Ads).</li>
+</ul>
+
+<p>For more information, see our <a href="privacy.html">Privacy Policy</a>.</p>
+<p><a href="index.html">Back</a></p>
+</div>
+
+<script>
+fetch('site.json').then(r => r.json()).then(s => {
+  document.querySelectorAll('.dev').forEach(e => e.textContent = s.developerName);
+  document.querySelectorAll('.mail').forEach(e => { e.textContent = s.email; e.href = 'mailto:' + s.email; });
+});
+</script>
+</body>
+</html>
